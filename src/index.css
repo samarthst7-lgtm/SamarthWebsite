@@ -1,111 +1,606 @@
-:root {
-  --text: #6b6375;
-  --text-h: #08060d;
-  --bg: #fff;
-  --border: #e5e4e7;
-  --code-bg: #f4f3ec;
-  --accent: #aa3bff;
-  --accent-bg: rgba(170, 59, 255, 0.1);
-  --accent-border: rgba(170, 59, 255, 0.5);
-  --social-bg: rgba(244, 243, 236, 0.5);
-  --shadow:
-    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+@import "tailwindcss";
 
-  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --mono: ui-monospace, Consolas, monospace;
 
-  font: 18px/145% var(--sans);
-  letter-spacing: 0.18px;
-  color-scheme: light dark;
-  color: var(--text);
-  background: var(--bg);
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+html {
 
-  @media (max-width: 1024px) {
-    font-size: 16px;
-  }
+  scroll-behavior:smooth;
+
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --text: #9ca3af;
-    --text-h: #f3f4f6;
-    --bg: #16171d;
-    --border: #2e303a;
-    --code-bg: #1f2028;
-    --accent: #c084fc;
-    --accent-bg: rgba(192, 132, 252, 0.15);
-    --accent-border: rgba(192, 132, 252, 0.5);
-    --social-bg: rgba(47, 48, 58, 0.5);
-    --shadow:
-      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
-  }
-
-  #social .button-icon {
-    filter: invert(1) brightness(2);
-  }
-}
 
 body {
-  margin: 0;
+
+  margin:0;
+
+  font-family:
+  Inter,
+  system-ui,
+  sans-serif;
+
+  background:#09090b;
+
+  color:white;
+
 }
 
-#root {
-  width: 1126px;
-  max-width: 100%;
-  margin: 0 auto;
-  text-align: center;
-  border-inline: 1px solid var(--border);
-  min-height: 100svh;
-  display: flex;
-  flex-direction: column;
-  box-sizing: border-box;
+
+
+* {
+
+  box-sizing:border-box;
+
 }
 
-h1,
-h2 {
-  font-family: var(--heading);
-  font-weight: 500;
-  color: var(--text-h);
+
+
+::selection {
+
+  background:#7c3aed;
+
+  color:white;
+
 }
 
-h1 {
-  font-size: 56px;
-  letter-spacing: -1.68px;
-  margin: 32px 0;
-  @media (max-width: 1024px) {
-    font-size: 36px;
-    margin: 20px 0;
-  }
-}
-h2 {
-  font-size: 24px;
-  line-height: 118%;
-  letter-spacing: -0.24px;
-  margin: 0 0 8px;
-  @media (max-width: 1024px) {
-    font-size: 20px;
-  }
-}
-p {
-  margin: 0;
+
+
+/* ========================= */
+/* DARK MODE DEFAULT */
+/* ========================= */
+
+
+.info-card,
+.project-card,
+.publication-card,
+.timeline-card,
+.theme-stat-card {
+
+
+  background:#18181b;
+
+  border:1px solid #27272a;
+
+
+  box-shadow:
+
+  0 0 30px rgba(124,58,237,0.18);
+
+
+  transition:all .35s ease;
+
+
 }
 
-code,
-.counter {
-  font-family: var(--mono);
-  display: inline-flex;
-  border-radius: 4px;
-  color: var(--text-h);
+
+
+
+
+.info-card:hover,
+.project-card:hover,
+.publication-card:hover,
+.timeline-card:hover,
+.theme-stat-card:hover {
+
+
+  border-color:#8b5cf6;
+
+
+  box-shadow:
+
+  0 0 50px rgba(139,92,246,0.45);
+
+
+  transform:translateY(-5px);
+
+
 }
 
-code {
-  font-size: 15px;
-  line-height: 135%;
-  padding: 4px 8px;
-  background: var(--code-bg);
+
+
+
+
+.theme-stat-number {
+
+  color:#c4b5fd;
+
+}
+
+
+
+.theme-stat-label {
+
+  color:#a1a1aa;
+
+}
+
+
+
+
+
+
+/* ========================= */
+/* PROFILE IMAGE DARK GLOW */
+/* ========================= */
+
+
+
+.photo-glow {
+
+
+  border:
+
+  2px solid rgba(167,139,250,0.8);
+
+
+
+  background:
+
+  linear-gradient(
+
+    145deg,
+
+    rgba(139,92,246,0.45),
+
+    rgba(124,58,237,0.15)
+
+  );
+
+
+
+  box-shadow:
+
+
+  0 0 30px rgba(139,92,246,0.8),
+
+
+  0 0 70px rgba(124,58,237,0.45);
+
+
+
+  transition:all .4s ease;
+
+
+}
+
+
+
+
+
+.photo-glow:hover {
+
+
+  transform:translateY(-5px);
+
+
+
+  box-shadow:
+
+
+  0 0 45px rgba(139,92,246,1),
+
+
+  0 0 100px rgba(124,58,237,0.7);
+
+
+}
+
+
+
+
+
+
+
+
+/* ========================= */
+/* LIGHT MODE */
+/* ========================= */
+
+
+html.light body {
+
+
+  background:#ffffff;
+
+  color:#064e3b;
+
+
+}
+
+
+
+
+
+
+html.light .bg-zinc-950 {
+
+
+  background:#ffffff !important;
+
+
+}
+
+
+
+
+
+html.light .bg-zinc-900 {
+
+
+  background:#ecfdf5 !important;
+
+
+}
+
+
+
+
+
+html.light h1,
+html.light h2,
+html.light h3,
+html.light h4 {
+
+
+  color:#064e3b;
+
+
+}
+
+
+
+
+
+html.light p {
+
+
+  color:#065f46;
+
+
+}
+
+
+
+
+
+/* Text conversion */
+
+
+html.light .text-zinc-400 {
+
+
+  color:#047857 !important;
+
+
+}
+
+
+
+
+
+html.light .text-zinc-300 {
+
+
+  color:#065f46 !important;
+
+
+}
+
+
+
+
+
+
+
+/* Violet to emerald */
+
+
+html.light .text-violet-400,
+html.light .text-violet-300 {
+
+
+  color:#059669 !important;
+
+
+}
+
+
+
+
+
+html.light .bg-violet-600 {
+
+
+  background:#059669 !important;
+
+
+}
+
+
+
+
+
+html.light .border-violet-500 {
+
+
+  border-color:#10b981 !important;
+
+
+}
+
+
+
+
+
+
+
+
+/* ========================= */
+/* LIGHT MODE CARDS */
+/* ========================= */
+
+
+
+html.light .info-card,
+html.light .project-card,
+html.light .publication-card,
+html.light .timeline-card,
+html.light .theme-stat-card {
+
+
+  background:#ffffff;
+
+
+  border:
+
+  1px solid rgba(16,185,129,0.35);
+
+
+
+  box-shadow:
+
+
+  0 0 35px rgba(16,185,129,0.20);
+
+
+
+}
+
+
+
+
+
+html.light .info-card:hover,
+html.light .project-card:hover,
+html.light .publication-card:hover,
+html.light .timeline-card:hover,
+html.light .theme-stat-card:hover {
+
+
+  border-color:#10b981;
+
+
+
+  box-shadow:
+
+
+  0 0 55px rgba(16,185,129,0.45);
+
+
+
+}
+
+
+
+
+
+
+
+
+/* Stats */
+
+html.light .theme-stat-number {
+
+
+  color:#059669;
+
+
+}
+
+
+
+
+
+html.light .theme-stat-label {
+
+
+  color:#065f46;
+
+
+}
+
+
+
+
+
+
+
+
+/* ========================= */
+/* PROFILE IMAGE LIGHT GLOW */
+/* ========================= */
+
+
+
+html.light .photo-glow {
+
+
+  border:
+
+  2px solid rgba(16,185,129,0.8);
+
+
+
+  background:
+
+
+  linear-gradient(
+
+    145deg,
+
+    rgba(16,185,129,0.35),
+
+    rgba(5,150,105,0.15)
+
+  );
+
+
+
+  box-shadow:
+
+
+  0 0 30px rgba(16,185,129,0.7),
+
+
+  0 0 70px rgba(5,150,105,0.4);
+
+
+
+}
+
+
+
+
+
+
+
+html.light .photo-glow:hover {
+
+
+  box-shadow:
+
+
+  0 0 45px rgba(16,185,129,1),
+
+
+  0 0 100px rgba(5,150,105,0.6);
+
+
+
+}
+
+
+
+
+
+
+
+
+/* ========================= */
+/* NAVBAR LIGHT */
+/* ========================= */
+
+
+
+html.light nav {
+
+
+  background:
+
+  rgba(255,255,255,0.9);
+
+
+
+  border-color:#a7f3d0;
+
+
+}
+
+
+
+
+
+html.light nav a {
+
+
+  color:#065f46;
+
+
+}
+
+
+
+
+
+html.light nav a:hover {
+
+
+  color:#059669;
+
+
+}
+
+
+
+
+
+
+
+
+/* Buttons */
+
+
+html.light button {
+
+
+  border-color:#10b981;
+
+
+  color:#065f46;
+
+
+}
+
+
+
+
+
+html.light button:hover {
+
+
+  background:#ecfdf5;
+
+
+}
+
+
+
+
+
+
+
+
+/* Smooth transitions */
+
+
+body,
+section,
+div,
+button,
+a {
+
+
+  transition:
+
+
+  background-color .3s ease,
+
+
+  border-color .3s ease,
+
+
+  color .3s ease,
+
+
+  box-shadow .3s ease;
+
+
 }
