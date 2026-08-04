@@ -1,12 +1,8 @@
 import { motion } from "framer-motion";
 import projects from "../data/projects";
 
-
 export default function FeaturedProjects() {
-
-
   return (
-
     <section
       id="projects"
       className="
@@ -18,8 +14,6 @@ export default function FeaturedProjects() {
       [html.light_&]:text-black
       "
     >
-
-
       <div
         className="
         max-w-7xl
@@ -27,41 +21,28 @@ export default function FeaturedProjects() {
         px-6
         "
       >
-
-
-
-
         {/* Header */}
 
-
         <motion.div
-
           initial={{
-            opacity:0,
-            y:30
+            opacity: 0,
+            y: 30,
           }}
-
           whileInView={{
-            opacity:1,
-            y:0
+            opacity: 1,
+            y: 0,
           }}
-
           viewport={{
-            once:true
+            once: true,
           }}
-
           transition={{
-            duration:0.6
+            duration: 0.6,
           }}
-
           className="
           text-center
           mb-16
           "
-
         >
-
-
           <p
             className="
             uppercase
@@ -75,13 +56,8 @@ export default function FeaturedProjects() {
             font-semibold
             "
           >
-
             Portfolio
-
           </p>
-
-
-
 
           <h2
             className="
@@ -94,13 +70,8 @@ export default function FeaturedProjects() {
             [html.light_&]:text-black
             "
           >
-
             Featured Projects
-
           </h2>
-
-
-
 
           <p
             className="
@@ -116,25 +87,12 @@ export default function FeaturedProjects() {
             leading-8
             "
           >
-
             Selected research projects spanning analog IC design,
             hardware security, MEMS interfaces and communication systems.
-
           </p>
-
-
         </motion.div>
 
-
-
-
-
-
-
-
         {/* Project Cards */}
-
-
 
         <div
           className="
@@ -143,50 +101,36 @@ export default function FeaturedProjects() {
           gap-8
           "
         >
-
-
-
-          {projects.map((project,index)=>(
-
-
-
+          {projects.map((project, index) => (
             <motion.div
-
-
-
               key={project.id}
-
-
-
               initial={{
-                opacity:0,
-                y:40
+                opacity: 0,
+                y: 40,
               }}
-
-
-
               whileInView={{
-                opacity:1,
-                y:0
+                opacity: 1,
+                y: 0,
               }}
-
-
-
+              whileHover={{
+                scale: 1.04,
+                transition: {
+                  type: "spring",
+                  stiffness: 420,
+                  damping: 24,
+                },
+              }}
               viewport={{
-                once:true
+                once: true,
               }}
-
-
-
               transition={{
-                duration:0.5,
-                delay:index*0.1
+                duration: 0.45,
+                delay: index * 0.08,
               }}
-
-
-
+              style={{
+                willChange: "transform",
+              }}
               className="
-
               project-card
 
               rounded-3xl
@@ -196,8 +140,6 @@ export default function FeaturedProjects() {
               transition
 
               duration-300
-
-
 
               bg-zinc-950
 
@@ -209,24 +151,13 @@ export default function FeaturedProjects() {
 
               shadow-violet-500/20
 
-
-
               [html.light_&]:bg-white
 
               [html.light_&]:border-emerald-500/30
 
               [html.light_&]:shadow-emerald-500/25
-
               "
-
-
-
             >
-
-
-
-
-
               <p
                 className="
                 text-violet-400
@@ -237,16 +168,8 @@ export default function FeaturedProjects() {
                 font-semibold
                 "
               >
-
                 {project.subtitle}
-
               </p>
-
-
-
-
-
-
 
               <h3
                 className="
@@ -257,19 +180,10 @@ export default function FeaturedProjects() {
                 text-white
 
                 [html.light_&]:text-emerald-950
-
                 "
               >
-
                 {project.title}
-
               </h3>
-
-
-
-
-
-
 
               <p
                 className="
@@ -282,21 +196,10 @@ export default function FeaturedProjects() {
                 leading-7
                 "
               >
-
                 {project.description}
-
               </p>
 
-
-
-
-
-
-
-
               {/* Technologies */}
-
-
 
               <div
                 className="
@@ -306,27 +209,17 @@ export default function FeaturedProjects() {
                 gap-2
                 "
               >
-
-
-
-                {project.technologies.map((tech)=>(
-
-
+                {project.technologies.map((tech) => (
                   <span
-
                     key={tech}
-
                     className="
-
                     rounded-full
 
                     border
 
-
                     border-violet-500/30
 
                     bg-violet-500/10
-
 
                     px-3
 
@@ -334,94 +227,43 @@ export default function FeaturedProjects() {
 
                     text-sm
 
-
                     text-violet-300
-
-
 
                     [html.light_&]:border-emerald-500/40
 
                     [html.light_&]:bg-emerald-500/10
 
                     [html.light_&]:text-emerald-700
-
                     "
-
                   >
-
                     {tech}
-
                   </span>
-
-
-
                 ))}
-
-
-
               </div>
 
-
-
-
-
-
-
-
-
               <button
-
                 className="
-
                 mt-8
 
                 text-violet-400
 
                 hover:text-violet-300
 
-
-
                 [html.light_&]:text-emerald-600
 
                 [html.light_&]:hover:text-emerald-700
 
-
                 font-semibold
 
                 transition
-
                 "
-
               >
-
-                Explore Project →
-
+                Explore Project → (Coming Soon)
               </button>
-
-
-
-
-
             </motion.div>
-
-
-
           ))}
-
-
-
         </div>
-
-
-
       </div>
-
-
-
     </section>
-
-
   );
-
-
 }

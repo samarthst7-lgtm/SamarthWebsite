@@ -1,48 +1,116 @@
-import Navbar from "./components/Navbar.jsx";
-import Home from "./pages/Home.jsx";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 
+import Navbar from "./components/Navbar";
 
-export default function App() {
+import Home from "./pages/Home";
 
-
-  return (
-
-    <div
-
-      className="
-
-      min-h-screen
-
-
-      bg-zinc-950
-
-      text-white
+import Skills from "./components/Skills";
+import ResearchSection from "./components/ResearchSection";
+import FeaturedProjects from "./components/FeaturedProjects";
+import Publications from "./components/Publications";
+import Talks from "./components/Talks";
+import Achievements from "./components/Achievements";
+import Contact from "./components/Contact";
 
 
 
-      [html.light]:bg-white
+export default function App(){
 
-      [html.light]:text-emerald-950
+  return(
 
-
-      "
-
-    >
+    <BrowserRouter>
 
 
       <Navbar />
 
 
-      <main>
-
-        <Home />
-
-      </main>
+      <Routes>
 
 
-    </div>
+        <Route
+
+          path="/"
+
+          element={<Home />}
+
+        />
+
+
+
+        <Route
+
+          path="/skills"
+
+          element={<Skills />}
+
+        />
+
+
+
+        <Route
+
+          path="/research"
+
+          element={<ResearchSection />}
+
+        />
+
+
+
+        <Route
+
+          path="/projects"
+
+          element={<FeaturedProjects />}
+
+        />
+
+
+
+        <Route
+
+          path="/publications"
+
+          element={<Publications />}
+
+        />
+
+
+
+        <Route
+
+          path="/talks"
+
+          element={<Talks />}
+
+        />
+
+
+
+        <Route
+
+          path="/achievements"
+
+          element={<Achievements />}
+
+        />
+
+
+
+        <Route
+
+          path="/contact"
+
+          element={<Contact />}
+
+        />
+
+
+      </Routes>
+
+
+    </BrowserRouter>
 
   );
-
 
 }

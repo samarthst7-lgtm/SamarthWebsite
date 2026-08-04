@@ -4,6 +4,26 @@ import samarthPhoto from "../assets/samarth.png";
 
 export default function Hero() {
 
+
+  const hoverCard = {
+
+    scale:1.08,
+
+    y:-8,
+
+    transition:{
+
+      type:"spring",
+
+      stiffness:300,
+
+      damping:20
+
+    }
+
+  };
+
+
   return (
 
     <section
@@ -23,6 +43,7 @@ export default function Hero() {
 
     >
 
+
       <div
 
         className="
@@ -33,6 +54,7 @@ export default function Hero() {
         "
 
       >
+
 
         <div
 
@@ -46,17 +68,28 @@ export default function Hero() {
         >
 
 
+
           {/* LEFT */}
+
 
           <motion.div
 
-            initial={{opacity:0,y:40}}
+            initial={{
+              opacity:0,
+              y:40
+            }}
 
-            animate={{opacity:1,y:0}}
+            animate={{
+              opacity:1,
+              y:0
+            }}
 
-            transition={{duration:0.8}}
+            transition={{
+              duration:0.8
+            }}
 
           >
+
 
 
             <p
@@ -108,7 +141,6 @@ export default function Hero() {
 
 
 
-
             <h2
 
               className="
@@ -124,15 +156,13 @@ export default function Hero() {
 
             >
 
-              Analog & Mixed-Signal IC Design
+              Analog & Mixed-Signal IC Design &
 
               <br/>
 
               Hardware Security Researcher
 
             </h2>
-
-
 
 
 
@@ -154,12 +184,9 @@ export default function Hero() {
 
             >
 
-              Designing energy-efficient silicon systems through
-              analog integrated circuits, secure hardware,
-              MEMS interfaces and emerging communication systems.
+              Advancing energy-efficient and secure hardware systems through innovative integrated circuits, emerging communication architectures, and MEMS interface technologies.
 
             </p>
-
 
 
 
@@ -180,12 +207,11 @@ export default function Hero() {
 
 
 
+              <motion.a
 
-
-              {/* DOWNLOAD CV */}
-
-
-              <a
+                whileHover={{
+                  scale:1.05
+                }}
 
                 href="/Samarth_CV.pdf"
 
@@ -221,20 +247,21 @@ export default function Hero() {
 
               >
 
-                Download CV ↓
+                Download CV (Available Soon) ↓
 
-              </a>
-
-
+              </motion.a>
 
 
 
 
 
-              {/* LAB WEBSITE */}
 
 
-              <a
+              <motion.a
+
+                whileHover={{
+                  scale:1.05
+                }}
 
                 href="https://labs.dese.iisc.ac.in/csrl/"
 
@@ -281,7 +308,7 @@ export default function Hero() {
 
                 Lab Website ↗
 
-              </a>
+              </motion.a>
 
 
 
@@ -302,14 +329,24 @@ export default function Hero() {
           {/* RIGHT */}
 
 
+
           <motion.div
 
 
-            initial={{opacity:0,x:40}}
+            initial={{
+              opacity:0,
+              x:40
+            }}
 
-            animate={{opacity:1,x:0}}
+            animate={{
+              opacity:1,
+              x:0
+            }}
 
-            transition={{duration:0.8,delay:0.2}}
+            transition={{
+              duration:0.8,
+              delay:0.2
+            }}
 
 
             className="
@@ -324,10 +361,37 @@ export default function Hero() {
 
 
 
-            {/* IMAGE */}
+            {/* PHOTO */}
 
 
-            <div
+
+            <motion.div
+
+
+              whileHover={{
+
+                scale:1.06
+
+              }}
+
+
+              transition={{
+
+                type:"spring",
+
+                stiffness:300,
+
+                damping:20
+
+              }}
+
+
+              style={{
+
+                willChange:"transform"
+
+              }}
+
 
 
               className="
@@ -337,22 +401,35 @@ export default function Hero() {
               p-3
 
 
-              bg-purple-500/20
+              bg-purple-500/30
+
+              border
+
+              border-purple-400/40
+
 
               shadow-xl
 
-              shadow-purple-500/40
+              shadow-purple-500/60
+
+
+              hover:shadow-[0_0_80px_rgba(139,92,246,0.9)]
 
 
 
-              [html.light_&]:bg-emerald-500/20
+              [html.light_&]:bg-emerald-500/30
 
-              [html.light_&]:shadow-emerald-500/40
+              [html.light_&]:border-emerald-400/40
 
+              [html.light_&]:shadow-emerald-500/60
+
+
+              [html.light_&]:hover:shadow-[0_0_80px_rgba(16,185,129,0.9)]
 
               "
 
             >
+
 
 
               <img
@@ -372,7 +449,8 @@ export default function Hero() {
               />
 
 
-            </div>
+            </motion.div>
+
 
 
 
@@ -382,6 +460,7 @@ export default function Hero() {
 
 
             {/* STATS */}
+
 
 
             <div
@@ -397,161 +476,145 @@ export default function Hero() {
             >
 
 
-              {/* Silicon Tapeouts */}
-
-              <div
-
-                className="
-
-                rounded-3xl
-
-                p-6
-
-                text-center
 
 
-                bg-zinc-900
+              {[
 
-                border
+                {
 
-                border-purple-500/30
+                  number:"3+",
+
+                  text:"Silicon Tapeouts"
+
+                },
+
+                {
+
+                  number:"3+",
+
+                  text:"IEEE Publications"
+
+                }
+
+              ].map((stat,index)=>(
 
 
 
-                [html.light_&]:bg-white
+                <motion.div
 
-                [html.light_&]:border-emerald-500/30
 
-                "
+                  key={index}
 
-              >
 
-                <h3
+                  whileHover={hoverCard}
+
+
+                  style={{
+
+                    willChange:"transform"
+
+                  }}
+
+
 
                   className="
 
-                  text-4xl
 
-                  font-black
+                  rounded-3xl
+
+                  p-6
+
+                  text-center
 
 
-                  text-purple-300
+                  bg-zinc-900
+
+                  border
+
+                  border-purple-500/40
 
 
-                  [html.light_&]:text-emerald-600
+                  shadow-lg
 
+                  shadow-purple-500/30
+
+
+
+                  hover:shadow-[0_0_60px_rgba(139,92,246,0.8)]
+
+
+
+                  [html.light_&]:bg-white
+
+                  [html.light_&]:border-emerald-500/40
+
+                  [html.light_&]:shadow-emerald-500/30
+
+
+                  [html.light_&]:hover:shadow-[0_0_60px_rgba(16,185,129,0.8)]
 
                   "
 
                 >
 
-                  2+
-
-                </h3>
 
 
-                <p
+                  <h3
 
-                  className="
+                    className="
 
-                  mt-2
+                    text-4xl
 
-                  text-zinc-400
-
-
-                  [html.light_&]:text-black
-
-                  "
-
-                >
-
-                  Silicon Tapeouts
-
-                </p>
+                    font-black
 
 
-              </div>
+                    text-purple-300
+
+
+                    [html.light_&]:text-emerald-600
+
+
+                    "
+
+                  >
+
+                    {stat.number}
+
+                  </h3>
 
 
 
 
 
+                  <p
+
+                    className="
+
+                    mt-2
+
+                    text-zinc-400
 
 
-              {/* IEEE Publications */}
+                    [html.light_&]:text-black
 
-              <div
+                    "
 
-                className="
+                  >
 
-                rounded-3xl
+                    {stat.text}
 
-                p-6
-
-                text-center
-
-
-                bg-zinc-900
-
-                border
-
-                border-purple-500/30
+                  </p>
 
 
 
-                [html.light_&]:bg-white
 
-                [html.light_&]:border-emerald-500/30
-
-                "
-
-              >
-
-                <h3
-
-                  className="
-
-                  text-4xl
-
-                  font-black
+                </motion.div>
 
 
-                  text-purple-300
+
+              ))}
 
 
-                  [html.light_&]:text-emerald-600
-
-
-                  "
-
-                >
-
-                  3+
-
-                </h3>
-
-
-                <p
-
-                  className="
-
-                  mt-2
-
-                  text-zinc-400
-
-
-                  [html.light_&]:text-black
-
-                  "
-
-                >
-
-                  IEEE Publications
-
-                </p>
-
-
-              </div>
 
 
             </div>

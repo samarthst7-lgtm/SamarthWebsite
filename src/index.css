@@ -1,15 +1,10 @@
 @import "tailwindcss";
 
-
 html {
-
   scroll-behavior:smooth;
-
 }
 
-
 body {
-
   margin:0;
 
   font-family:
@@ -20,27 +15,16 @@ body {
   background:#09090b;
 
   color:white;
-
 }
-
-
 
 * {
-
   box-sizing:border-box;
-
 }
-
-
 
 ::selection {
-
   background:#7c3aed;
-
   color:white;
-
 }
-
 
 
 /* ========================= */
@@ -52,25 +36,23 @@ body {
 .project-card,
 .publication-card,
 .timeline-card,
-.theme-stat-card {
-
+.research-card,
+.theme-stat-card,
+.achievement-card {
 
   background:#18181b;
 
   border:1px solid #27272a;
 
-
   box-shadow:
-
   0 0 30px rgba(124,58,237,0.18);
 
-
-  transition:all .35s ease;
-
+  transition:
+  border-color .20s ease-out,
+  box-shadow .20s ease-out,
+  transform .25s ease-out;
 
 }
-
-
 
 
 
@@ -78,42 +60,29 @@ body {
 .project-card:hover,
 .publication-card:hover,
 .timeline-card:hover,
-.theme-stat-card:hover {
-
+.research-card:hover,
+.theme-stat-card:hover,
+.achievement-card:hover {
 
   border-color:#8b5cf6;
 
-
   box-shadow:
-
   0 0 50px rgba(139,92,246,0.45);
-
 
   transform:translateY(-5px);
 
-
 }
-
-
 
 
 
 .theme-stat-number {
-
   color:#c4b5fd;
-
 }
-
 
 
 .theme-stat-label {
-
   color:#a1a1aa;
-
 }
-
-
-
 
 
 
@@ -122,14 +91,10 @@ body {
 /* ========================= */
 
 
-
 .photo-glow {
 
-
   border:
-
   2px solid rgba(167,139,250,0.8);
-
 
 
   background:
@@ -145,48 +110,31 @@ body {
   );
 
 
-
   box-shadow:
 
-
   0 0 30px rgba(139,92,246,0.8),
-
 
   0 0 70px rgba(124,58,237,0.45);
 
 
-
   transition:all .4s ease;
 
-
 }
-
-
 
 
 
 .photo-glow:hover {
 
-
   transform:translateY(-5px);
-
 
 
   box-shadow:
 
-
   0 0 45px rgba(139,92,246,1),
-
 
   0 0 100px rgba(124,58,237,0.7);
 
-
 }
-
-
-
-
-
 
 
 
@@ -197,41 +145,26 @@ body {
 
 html.light body {
 
-
   background:#ffffff;
 
   color:#064e3b;
 
-
 }
-
-
-
 
 
 
 html.light .bg-zinc-950 {
 
-
   background:#ffffff !important;
 
-
 }
-
-
-
 
 
 html.light .bg-zinc-900 {
 
-
   background:#ecfdf5 !important;
 
-
 }
-
-
-
 
 
 html.light h1,
@@ -239,97 +172,56 @@ html.light h2,
 html.light h3,
 html.light h4 {
 
-
   color:#064e3b;
 
-
 }
-
-
-
 
 
 html.light p {
 
-
   color:#065f46;
-
 
 }
 
-
-
-
-
-/* Text conversion */
 
 
 html.light .text-zinc-400 {
 
-
   color:#047857 !important;
 
-
 }
-
-
-
 
 
 html.light .text-zinc-300 {
 
-
   color:#065f46 !important;
-
 
 }
 
-
-
-
-
-
-
-/* Violet to emerald */
 
 
 html.light .text-violet-400,
 html.light .text-violet-300 {
 
-
   color:#059669 !important;
 
-
 }
-
-
 
 
 
 html.light .bg-violet-600 {
 
-
   background:#059669 !important;
 
-
 }
-
-
 
 
 
 html.light .border-violet-500 {
 
-
   border-color:#10b981 !important;
 
-
 }
-
-
-
-
-
 
 
 
@@ -338,33 +230,25 @@ html.light .border-violet-500 {
 /* ========================= */
 
 
-
 html.light .info-card,
 html.light .project-card,
 html.light .publication-card,
 html.light .timeline-card,
-html.light .theme-stat-card {
-
+html.light .research-card,
+html.light .theme-stat-card,
+html.light .achievement-card {
 
   background:#ffffff;
 
-
   border:
-
   1px solid rgba(16,185,129,0.35);
-
 
 
   box-shadow:
 
-
   0 0 35px rgba(16,185,129,0.20);
 
-
-
 }
-
-
 
 
 
@@ -372,55 +256,39 @@ html.light .info-card:hover,
 html.light .project-card:hover,
 html.light .publication-card:hover,
 html.light .timeline-card:hover,
-html.light .theme-stat-card:hover {
-
+html.light .research-card:hover,
+html.light .theme-stat-card:hover,
+html.light .achievement-card:hover {
 
   border-color:#10b981;
 
 
-
   box-shadow:
-
 
   0 0 55px rgba(16,185,129,0.45);
 
 
+  transform:translateY(-5px);
 
 }
-
-
-
-
-
 
 
 
 /* Stats */
 
-html.light .theme-stat-number {
 
+html.light .theme-stat-number {
 
   color:#059669;
 
-
 }
-
-
-
 
 
 html.light .theme-stat-label {
 
-
   color:#065f46;
 
-
 }
-
-
-
-
-
 
 
 
@@ -429,18 +297,14 @@ html.light .theme-stat-label {
 /* ========================= */
 
 
-
 html.light .photo-glow {
-
 
   border:
 
   2px solid rgba(16,185,129,0.8);
 
 
-
   background:
-
 
   linear-gradient(
 
@@ -453,44 +317,25 @@ html.light .photo-glow {
   );
 
 
-
   box-shadow:
-
 
   0 0 30px rgba(16,185,129,0.7),
 
-
   0 0 70px rgba(5,150,105,0.4);
 
-
-
 }
-
-
-
-
 
 
 
 html.light .photo-glow:hover {
 
-
   box-shadow:
-
 
   0 0 45px rgba(16,185,129,1),
 
-
   0 0 100px rgba(5,150,105,0.6);
 
-
-
 }
-
-
-
-
-
 
 
 
@@ -499,49 +344,30 @@ html.light .photo-glow:hover {
 /* ========================= */
 
 
-
 html.light nav {
 
-
   background:
-
   rgba(255,255,255,0.9);
-
-
 
   border-color:#a7f3d0;
 
-
 }
-
-
 
 
 
 html.light nav a {
 
-
   color:#065f46;
 
-
 }
-
-
 
 
 
 html.light nav a:hover {
 
-
   color:#059669;
 
-
 }
-
-
-
-
-
 
 
 
@@ -550,31 +376,19 @@ html.light nav a:hover {
 
 html.light button {
 
-
   border-color:#10b981;
-
 
   color:#065f46;
 
-
 }
-
-
 
 
 
 html.light button:hover {
 
-
   background:#ecfdf5;
 
-
 }
-
-
-
-
-
 
 
 
@@ -587,20 +401,14 @@ div,
 button,
 a {
 
-
   transition:
-
 
   background-color .3s ease,
 
-
   border-color .3s ease,
-
 
   color .3s ease,
 
-
   box-shadow .3s ease;
-
 
 }

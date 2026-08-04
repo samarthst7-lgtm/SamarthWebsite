@@ -56,7 +56,6 @@ export default function ResearchSection() {
 
         >
 
-
           <p
             className="
             uppercase
@@ -77,7 +76,6 @@ export default function ResearchSection() {
 
 
 
-
           <h2
             className="
             mt-4
@@ -93,7 +91,6 @@ export default function ResearchSection() {
             Research Areas
 
           </h2>
-
 
 
 
@@ -160,6 +157,30 @@ export default function ResearchSection() {
               }}
 
 
+              whileHover={{
+
+                scale:1.03,
+
+                transition:{
+
+                  type:"spring",
+
+                  stiffness:350,
+
+                  damping:30,
+
+                  mass:0.7
+
+                }
+
+              }}
+
+
+              style={{
+                willChange:"transform"
+              }}
+
+
               viewport={{
                 once:true
               }}
@@ -200,7 +221,6 @@ export default function ResearchSection() {
             >
 
 
-
               {/* Icon */}
 
 
@@ -213,14 +233,7 @@ export default function ResearchSection() {
                 {area.icon}
 
               </div>
-
-
-
-
-
-
-
-              <h3
+                            <h3
                 className="
                 mt-6
                 text-2xl
@@ -282,12 +295,14 @@ export default function ResearchSection() {
 
 
                 font-semibold
+
                 transition
+
                 "
 
               >
 
-                Learn More →
+                Learn More → (Coming Soon)
 
               </button>
 

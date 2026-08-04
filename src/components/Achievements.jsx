@@ -155,6 +155,17 @@ export default function Achievements() {
                 y:0
               }}
 
+              whileHover={{
+                scale:1.03,
+
+                transition:{
+                  type:"spring",
+                  stiffness:350,
+                  damping:30,
+                  mass:0.7,
+                },
+              }}
+
               viewport={{
                 once:true
               }}
@@ -164,8 +175,14 @@ export default function Achievements() {
                 delay:index*0.1
               }}
 
+              style={{
+                willChange:"transform",
+              }}
+
 
               className="
+
+              achievement-card
 
               rounded-3xl
 

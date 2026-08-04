@@ -4,6 +4,20 @@ import { motion } from "framer-motion";
 export default function Contact() {
 
 
+  const cardHover = {
+
+    scale:1.03,
+
+    transition:{
+      type:"spring",
+      stiffness:350,
+      damping:30,
+      mass:0.7
+    }
+
+  };
+
+
   return (
 
     <section
@@ -14,16 +28,18 @@ export default function Contact() {
       bg-zinc-950
       py-24
       text-white
+
+      [html.light_&]:bg-white
+      [html.light_&]:text-black
       "
 
     >
 
 
-
       <div
 
         className="
-        max-w-5xl
+        max-w-6xl
         mx-auto
         px-6
         "
@@ -31,45 +47,35 @@ export default function Contact() {
       >
 
 
-
-
+        {/* Header */}
 
 
         <motion.div
-
 
           initial={{
             opacity:0,
             y:30
           }}
 
-
           whileInView={{
             opacity:1,
             y:0
           }}
 
-
           viewport={{
             once:true
           }}
-
 
           transition={{
             duration:0.6
           }}
 
-
-
           className="
           text-center
+          mb-16
           "
 
         >
-
-
-
-
 
 
           <p
@@ -80,6 +86,8 @@ export default function Contact() {
             text-violet-400
             text-sm
             font-semibold
+
+            [html.light_&]:text-emerald-600
             "
 
           >
@@ -91,15 +99,16 @@ export default function Contact() {
 
 
 
-
-
-
           <h2
 
             className="
             mt-4
             text-5xl
             font-black
+
+            text-white
+
+            [html.light_&]:text-black
             "
 
           >
@@ -111,15 +120,14 @@ export default function Contact() {
 
 
 
-
-
-
           <p
 
             className="
             mt-6
             text-zinc-400
             text-lg
+
+            [html.light_&]:text-emerald-800
             "
 
           >
@@ -131,9 +139,6 @@ export default function Contact() {
           </p>
 
 
-
-
-
         </motion.div>
 
 
@@ -143,42 +148,12 @@ export default function Contact() {
 
 
 
-
-        <motion.div
-
-
-          initial={{
-            opacity:0,
-            y:40
-          }}
-
-
-          whileInView={{
-            opacity:1,
-            y:0
-          }}
-
-
-          viewport={{
-            once:true
-          }}
-
-
-          transition={{
-            duration:0.6,
-            delay:0.2
-          }}
-
-
+        <div
 
           className="
-          info-card
-          mt-12
-          rounded-3xl
-          p-10
           grid
           md:grid-cols-2
-          gap-8
+          gap-10
           "
 
         >
@@ -189,222 +164,379 @@ export default function Contact() {
 
 
 
+          {/* Location Card */}
 
-          <div>
+
+
+          <motion.div
+
+            whileHover={cardHover}
+
+            style={{
+              willChange:"transform"
+            }}
+
+            className="
+            info-card
+
+            rounded-3xl
+
+            overflow-hidden
+
+            bg-zinc-900
+
+            border
+            border-violet-500/30
+
+            shadow-lg
+            shadow-violet-500/20
+
+
+            [html.light_&]:bg-white
+
+            [html.light_&]:border-emerald-500/30
+
+            [html.light_&]:shadow-emerald-500/25
+
+            "
+
+          >
+
+
+
+            <div
+
+              className="
+              p-8
+              "
+
+            >
+
+
+              <h3
+
+                className="
+                text-2xl
+                font-bold
+
+                text-violet-300
+
+                [html.light_&]:text-emerald-700
+                "
+
+              >
+
+                Location
+
+              </h3>
+
+
+
+
+              <p
+
+                className="
+                mt-4
+                text-zinc-400
+                leading-7
+
+                [html.light_&]:text-emerald-800
+                "
+
+              >
+
+                Room No. 135, CSRL<br/>
+                Circuits & Security Research Lab<br/>
+                Department of Electronic Systems Engineering<br/>
+                IISc Bangalore 560012
+
+              </p>
+
+
+            </div>
+
+
+
+
+
+            <iframe
+
+              title="IISc Location"
+
+              src="https://www.google.com/maps?q=Department+of+Electronic+Systems+Engineering,+IISc+Bangalore&output=embed"
+
+              className="
+              w-full
+              h-64
+              border-0
+              "
+
+              loading="lazy"
+
+              allowFullScreen
+
+            />
+
+
+          </motion.div>
+
+
+
+
+
+
+
+
+
+          {/* Connect Card */}
+
+
+
+          <motion.div
+
+
+            whileHover={cardHover}
+
+
+            style={{
+              willChange:"transform"
+            }}
+
+
+            className="
+            info-card
+
+            rounded-3xl
+
+            p-8
+
+            bg-zinc-900
+
+            border
+            border-violet-500/30
+
+            shadow-lg
+            shadow-violet-500/20
+
+
+            [html.light_&]:bg-white
+
+            [html.light_&]:border-emerald-500/30
+
+            [html.light_&]:shadow-emerald-500/25
+
+            "
+
+          >
+
+
 
 
             <h3
 
               className="
-              text-xl
+              text-2xl
               font-bold
+
               text-violet-300
+
+              [html.light_&]:text-emerald-700
+
               "
 
             >
 
-              Email
+              Connect
 
             </h3>
 
 
 
-            <a
 
-              href="mailto:samarthst@iisc.ac.in"
+
+
+            <div
 
               className="
-              mt-3
-              block
-              text-zinc-400
-              hover:text-violet-400
-              transition
+              mt-8
+              space-y-7
               "
 
             >
 
-              samarthst@iisc.ac.in
 
-            </a>
 
 
-          </div>
 
+              <div>
 
 
+                <p
 
+                  className="
+                  font-semibold
+                  text-white
 
+                  [html.light_&]:text-black
+                  "
 
+                >
 
+                  Email
 
+                </p>
 
-          <div>
 
 
-            <h3
+                <a
 
-              className="
-              text-xl
-              font-bold
-              text-violet-300
-              "
+                  href="mailto:samarthst@iisc.ac.in"
 
-            >
+                  className="
+                  text-zinc-400
+                  hover:text-violet-400
+                  transition
 
-              Phone
+                  [html.light_&]:text-emerald-800
 
-            </h3>
+                  "
 
+                >
 
+                  samarthst@iisc.ac.in
 
-            <a
+                </a>
 
-              href="tel:+919108734473"
 
-              className="
-              mt-3
-              block
-              text-zinc-400
-              hover:text-violet-400
-              transition
-              "
+              </div>
 
-            >
 
-              +91 9108734473
 
-            </a>
 
 
-          </div>
 
 
 
+              <div>
 
 
+                <p
 
+                  className="
+                  font-semibold
+                  text-white
 
+                  [html.light_&]:text-black
+                  "
 
+                >
 
-          <div>
+                  LinkedIn
 
+                </p>
 
-            <h3
 
-              className="
-              text-xl
-              font-bold
-              text-violet-300
-              "
 
-            >
+                <a
 
-              Google Scholar
+                  href="https://www.linkedin.com/in/samarth-s-t-a64249203"
 
-            </h3>
+                  target="_blank"
 
+                  rel="noreferrer"
 
+                  className="
+                  text-zinc-400
+                  hover:text-violet-400
+                  transition
 
-            <a
+                  [html.light_&]:text-emerald-800
 
-              href="https://scholar.google.com/citations?user=CiwWSQsAAAAJ&hl=en"
+                  "
 
-              target="_blank"
+                >
 
-              rel="noreferrer"
+                  Professional Profile ↗
 
-              className="
-              mt-3
-              block
-              text-zinc-400
-              hover:text-violet-400
-              transition
-              "
+                </a>
 
-            >
 
-              View Publications ↗
+              </div>
 
-            </a>
 
 
-          </div>
 
 
 
 
 
+              <div>
 
 
+                <p
 
+                  className="
+                  font-semibold
+                  text-white
 
-          <div>
+                  [html.light_&]:text-black
+                  "
 
+                >
 
-            <h3
+                  Publications
 
-              className="
-              text-xl
-              font-bold
-              text-violet-300
-              "
+                </p>
 
-            >
 
-              LinkedIn
 
-            </h3>
+                <a
 
+                  href="https://scholar.google.com/citations?user=CiwWSQsAAAAJ&hl=en"
 
+                  target="_blank"
 
-            <a
+                  rel="noreferrer"
 
-              href="https://www.linkedin.com/in/samarth-s-t-a64249203"
+                  className="
+                  text-zinc-400
+                  hover:text-violet-400
+                  transition
 
-              target="_blank"
+                  [html.light_&]:text-emerald-800
 
-              rel="noreferrer"
+                  "
 
-              className="
-              mt-3
-              block
-              text-zinc-400
-              hover:text-violet-400
-              transition
-              "
+                >
 
-            >
+                  Google Scholar ↗
 
-              Professional Profile ↗
+                </a>
 
-            </a>
 
+              </div>
 
-          </div>
 
 
 
 
+            </div>
 
 
+          </motion.div>
 
-        </motion.div>
 
 
 
-
+        </div>
 
 
       </div>
-
-
-
 
 
     </section>
 
 
   );
-
 
 }

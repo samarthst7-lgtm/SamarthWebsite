@@ -1,9 +1,7 @@
 import { motion } from "framer-motion";
 import publications from "../data/publications";
 
-
 export default function Publications() {
-
 
   return (
 
@@ -19,7 +17,6 @@ export default function Publications() {
       "
     >
 
-
       <div
         className="
         max-w-7xl
@@ -28,40 +25,27 @@ export default function Publications() {
         "
       >
 
-
-
-
-
-
         {/* Header */}
 
-
-
         <motion.div
-
 
           initial={{
             opacity:0,
             y:30
           }}
 
-
           whileInView={{
             opacity:1,
             y:0
           }}
 
-
           viewport={{
             once:true
           }}
 
-
           transition={{
             duration:0.6
           }}
-
-
 
           className="
           text-center
@@ -69,8 +53,6 @@ export default function Publications() {
           "
 
         >
-
-
 
           <p
             className="
@@ -91,9 +73,6 @@ export default function Publications() {
           </p>
 
 
-
-
-
           <h2
             className="
             mt-4
@@ -109,10 +88,6 @@ export default function Publications() {
             Publications
 
           </h2>
-
-
-
-
 
 
           <p
@@ -137,6 +112,64 @@ export default function Publications() {
 
 
 
+          {/* Google Scholar */}
+
+          <a
+
+            href="https://scholar.google.com/citations?user=CiwWSQsAAAAJ&hl=en"
+
+            target="_blank"
+
+            rel="noreferrer"
+
+            className="
+
+            inline-flex
+
+            mt-8
+
+            rounded-xl
+
+            border
+
+            border-violet-500/40
+
+            px-5
+
+            py-2
+
+
+            text-violet-300
+
+            font-semibold
+
+
+            hover:border-violet-500
+
+            hover:text-violet-200
+
+            hover:shadow-[0_0_20px_rgba(139,92,246,0.5)]
+
+
+            [html.light_&]:border-emerald-500/40
+
+            [html.light_&]:text-emerald-700
+
+            [html.light_&]:hover:border-emerald-600
+
+            [html.light_&]:hover:shadow-[0_0_20px_rgba(16,185,129,0.5)]
+
+
+            transition
+
+            "
+
+          >
+
+            Google Scholar ↗
+
+          </a>
+
 
         </motion.div>
 
@@ -145,12 +178,7 @@ export default function Publications() {
 
 
 
-
-
-
         {/* Publication List */}
-
-
 
 
         <div
@@ -162,50 +190,54 @@ export default function Publications() {
         >
 
 
-
-
-
-
           {publications.map((paper,index)=>(
-
-
 
 
             <motion.div
 
-
-
               key={paper.id}
-
-
 
               initial={{
                 opacity:0,
                 y:40
               }}
 
-
-
               whileInView={{
                 opacity:1,
                 y:0
               }}
 
+              whileHover={{
+
+                scale:1.03,
+
+                transition:{
+
+                  type:"spring",
+
+                  stiffness:350,
+
+                  damping:30,
+
+                  mass:0.7
+
+                }
+
+              }}
+
+              style={{
+                willChange:"transform"
+              }}
 
 
               viewport={{
                 once:true
               }}
 
-
-
               transition={{
                 duration:0.5,
                 delay:index*0.1
               }}
-
-
-
 
 
               className="
@@ -221,7 +253,6 @@ export default function Publications() {
               duration-300
 
 
-
               bg-zinc-950
 
               border
@@ -233,7 +264,6 @@ export default function Publications() {
               shadow-violet-500/20
 
 
-
               [html.light_&]:bg-white
 
               [html.light_&]:border-emerald-500/30
@@ -243,11 +273,6 @@ export default function Publications() {
               "
 
             >
-
-
-
-
-
 
 
               <div
@@ -262,12 +287,7 @@ export default function Publications() {
               >
 
 
-
-
-
-
                 <div>
-
 
                   <span
 
@@ -291,7 +311,6 @@ export default function Publications() {
                     text-violet-300
 
 
-
                     [html.light_&]:bg-emerald-500/10
 
                     [html.light_&]:border-emerald-500/30
@@ -305,12 +324,6 @@ export default function Publications() {
                     {paper.status}
 
                   </span>
-
-
-
-
-
-
 
 
                   <h3
@@ -333,15 +346,7 @@ export default function Publications() {
                   </h3>
 
 
-
-
-
                 </div>
-
-
-
-
-
 
 
                 <div
@@ -352,8 +357,6 @@ export default function Publications() {
 
                 >
 
-
-
                   <p
 
                     className="
@@ -362,7 +365,9 @@ export default function Publications() {
                     [html.light_&]:text-emerald-600
 
                     font-bold
+
                     text-lg
+
                     "
 
                   >
@@ -370,9 +375,6 @@ export default function Publications() {
                     {paper.year}
 
                   </p>
-
-
-
 
 
                   <p
@@ -391,26 +393,11 @@ export default function Publications() {
                   </p>
 
 
-
                 </div>
 
 
-
-
-
               </div>
-
-
-
-
-
-
-
-
-
-
-              {/* Authors */}
-
+                            {/* Authors */}
 
 
               <p
@@ -511,7 +498,7 @@ export default function Publications() {
 
 
 
-              {/* Links */}
+              {/* DOI Link */}
 
 
 
@@ -570,55 +557,6 @@ export default function Publications() {
                   DOI ↗
 
                 </a>
-
-
-
-
-
-
-                <a
-
-                  href="https://scholar.google.com/citations?user=CiwWSQsAAAAJ&hl=en"
-
-                  target="_blank"
-
-                  rel="noreferrer"
-
-                  className="
-
-                  rounded-xl
-
-                  border
-
-                  border-zinc-700
-
-                  px-5
-
-                  py-2
-
-
-                  hover:border-violet-500
-
-
-
-                  [html.light_&]:border-emerald-500
-
-                  [html.light_&]:text-black
-
-                  [html.light_&]:hover:border-emerald-600
-
-
-                  transition
-
-                  "
-
-                >
-
-                  Google Scholar ↗
-
-                </a>
-
-
 
 
 

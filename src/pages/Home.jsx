@@ -1,12 +1,8 @@
 import Hero from "../components/Hero";
 import About from "../components/About";
-import ResearchSection from "../components/ResearchSection";
-import FeaturedProjects from "../components/FeaturedProjects";
-import Publications from "../components/Publications";
+import Skills from "../components/Skills";
 import Timeline from "../components/Timeline";
-import Contact from "../components/Contact";
-import Achievements from "../components/Achievements";
-import VisitorCount from "../components/VisitorCount";
+
 
 export default function Home() {
 
@@ -22,31 +18,14 @@ export default function Home() {
       <About />
 
 
-      <ResearchSection />
-
-
-      <FeaturedProjects />
-
-
-      <Publications />
-
-
-      <Achievements />
+      <Skills />
 
 
       <Timeline />
 
 
-      <Contact />
-
-
-      <VisitorCount />
-
-
     </main>
 
-
   );
-
 
 }

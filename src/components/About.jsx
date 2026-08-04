@@ -22,7 +22,6 @@ export default function About() {
     >
 
 
-
       <div
 
         className="
@@ -32,9 +31,6 @@ export default function About() {
         "
 
       >
-
-
-
 
 
         <div
@@ -50,43 +46,30 @@ export default function About() {
 
 
 
-
-
-
           {/* Left Content */}
 
 
-
-
-
           <motion.div
-
 
             initial={{
               opacity:0,
               x:-40
             }}
 
-
             whileInView={{
               opacity:1,
               x:0
             }}
 
-
             viewport={{
               once:true
             }}
-
 
             transition={{
               duration:0.6
             }}
 
           >
-
-
-
 
 
             <p
@@ -108,10 +91,6 @@ export default function About() {
               About Me
 
             </p>
-
-
-
-
 
 
 
@@ -138,11 +117,6 @@ export default function About() {
 
 
 
-
-
-
-
-
             <p
 
               className="
@@ -158,17 +132,11 @@ export default function About() {
 
             >
 
-              I am a PhD researcher in the Department of Electronic
+              I am a PhD researcher at the Circuits and Security Research Lab (CSRL) in the Department of Electronic
               Systems Engineering at the Indian Institute of Science
               (IISc), Bengaluru.
 
             </p>
-
-
-
-
-
-
 
 
 
@@ -195,11 +163,6 @@ export default function About() {
 
 
 
-
-
-
-
-
             <p
 
               className="
@@ -222,12 +185,7 @@ export default function About() {
             </p>
 
 
-
-
-
-
           </motion.div>
-
 
 
 
@@ -240,33 +198,25 @@ export default function About() {
 
 
 
-
-
           <motion.div
-
 
             initial={{
               opacity:0,
               x:40
             }}
 
-
             whileInView={{
               opacity:1,
               x:0
             }}
 
-
             viewport={{
               once:true
             }}
 
-
             transition={{
               duration:0.6
             }}
-
-
 
             className="
             grid
@@ -277,289 +227,155 @@ export default function About() {
 
 
 
-
-
-
-
-            <div
-
-              className="
-              info-card
-              rounded-3xl
-              p-8
-              transition
-              duration-300
-
-
-              bg-zinc-950
-
-              border
-
-              border-violet-500/30
-
-              shadow-lg
-
-              shadow-violet-500/20
-
-
-
-              [html.light_&]:bg-white
-
-              [html.light_&]:border-emerald-500/30
-
-              [html.light_&]:shadow-emerald-500/25
-
-              "
-
-            >
-
-
-
-              <h3
-
-                className="
-                text-xl
-                font-bold
-
-                text-violet-300
-
-                [html.light_&]:text-emerald-700
-
-                "
-
-              >
-
-                Education
-
-              </h3>
-
-
-
-
-
-              <p
-
-                className="
-                mt-4
-
-                text-zinc-400
-
-                [html.light_&]:text-emerald-800
-
-                leading-7
-                "
-
-              >
-
+            {[
+              {
+                title:"Education",
+                content:
+                <>
                 PhD Researcher<br/>
-
                 Electronics Systems Engineering<br/>
-
                 Indian Institute of Science (IISc), Bengaluru
+                </>
+              },
 
-              </p>
-
-
-
-            </div>
-
-
-
-
-
-
-
-
-
-            <div
-
-              className="
-              info-card
-              rounded-3xl
-              p-8
-              transition
-              duration-300
-
-
-              bg-zinc-950
-
-              border
-
-              border-violet-500/30
-
-              shadow-lg
-
-              shadow-violet-500/20
-
-
-
-              [html.light_&]:bg-white
-
-              [html.light_&]:border-emerald-500/30
-
-              [html.light_&]:shadow-emerald-500/25
-
-              "
-
-            >
-
-
-
-              <h3
-
-                className="
-                text-xl
-                font-bold
-
-                text-violet-300
-
-                [html.light_&]:text-emerald-700
-
-                "
-
-              >
-
-                Research Focus
-
-              </h3>
-
-
-
-
-
-
-              <p
-
-                className="
-                mt-4
-
-                text-zinc-400
-
-                [html.light_&]:text-emerald-800
-
-                leading-7
-                "
-
-              >
-
+              {
+                title:"Research Focus",
+                content:
+                <>
                 Analog & Mixed-Signal IC Design<br/>
-
                 Hardware Security<br/>
-
                 MEMS Interfaces<br/>
-
                 Ultra-Low-Power Systems<br/>
-
                 Biomedical Electronics
+                </>
+              },
 
-              </p>
-
-
-
-
-            </div>
-
-
-
-
-
-
-
-
-
-            <div
-
-              className="
-              info-card
-              rounded-3xl
-              p-8
-              transition
-              duration-300
-
-
-              bg-zinc-950
-
-              border
-
-              border-violet-500/30
-
-              shadow-lg
-
-              shadow-violet-500/20
-
-
-
-              [html.light_&]:bg-white
-
-              [html.light_&]:border-emerald-500/30
-
-              [html.light_&]:shadow-emerald-500/25
-
-              "
-
-            >
-
-
-
-
-              <h3
-
-                className="
-                text-xl
-                font-bold
-
-                text-violet-300
-
-                [html.light_&]:text-emerald-700
-
-                "
-
-              >
-
-                Design Experience
-
-              </h3>
-
-
-
-
-
-
-
-              <p
-
-                className="
-                mt-4
-
-                text-zinc-400
-
-                [html.light_&]:text-emerald-800
-
-                leading-7
-                "
-
-              >
-
+              {
+                title:"Design Experience",
+                content:
+                <>
                 ASIC design and silicon validation<br/>
-
                 TSMC 65nm implementations<br/>
-
                 Analog front-end design<br/>
-
                 Low-power sensor interfaces
+                </>
+              }
 
-              </p>
-
-
-
-
-
-            </div>
+            ].map((card,index)=>(
 
 
+              <motion.div
+
+                key={index}
+
+                whileHover={{
+
+                  scale:1.03,
+
+                  transition:{
+
+                    type:"spring",
+
+                    stiffness:350,
+
+                    damping:30,
+
+                    mass:0.7
+
+                  }
+
+                }}
+
+                style={{
+
+                  willChange:"transform"
+
+                }}
+
+
+                className="
+
+                info-card
+
+                rounded-3xl
+
+                p-8
+
+                transition
+
+                duration-300
+
+
+                bg-zinc-950
+
+                border
+
+                border-violet-500/30
+
+                shadow-lg
+
+                shadow-violet-500/20
 
 
 
+                [html.light_&]:bg-white
+
+                [html.light_&]:border-emerald-500/30
+
+                [html.light_&]:shadow-emerald-500/25
+
+                "
+
+              >
+
+
+
+                <h3
+
+                  className="
+                  text-xl
+                  font-bold
+
+                  text-violet-300
+
+                  [html.light_&]:text-emerald-700
+
+                  "
+
+                >
+
+                  {card.title}
+
+                </h3>
+
+
+
+
+                <p
+
+                  className="
+                  mt-4
+
+                  text-zinc-400
+
+                  [html.light_&]:text-emerald-800
+
+                  leading-7
+
+                  "
+
+                >
+
+                  {card.content}
+
+                </p>
+
+
+
+              </motion.div>
+
+
+            ))}
 
 
 
@@ -568,24 +384,14 @@ export default function About() {
 
 
 
-
-
         </div>
-
-
-
 
 
       </div>
 
 
-
-
-
     </section>
 
-
   );
-
 
 }
